@@ -1,3 +1,3 @@
 Welcome to the whedcapp wiki!
-- [Installation]
+- [Installation](https://github.com/whedcapp/whedcapp/wiki/Installation)
 
