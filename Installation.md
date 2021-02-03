@@ -1,1 +1,1 @@
-# Installation instructions
+The system is based on gradle. Once you have installed all necessary tools and libraries as well as prepared an password authenticated system user to mysql, then you can use gradle to build the system. To build the system, you need to open a terminal window and enter the directory and type 'gradle'. However, to prepare mysql, you need to prepare a system user (which can be disabled after installation) by following these steps: TBA (handle different platforms, plugin caching_sha2_password
